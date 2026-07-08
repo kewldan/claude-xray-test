@@ -1,0 +1,19 @@
+# Runtime working dir (downloaded clients, clones, results, user configs)
+.xray-test/
+xray-test-workspace/
+
+# Never commit real user configs or run outputs (may contain UUIDs / keys / IPs)
+**/user-config.json
+**/run-config.json
+**/results/
+**/clients/
+**/changelogs/
+**/repo/
+manifest.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

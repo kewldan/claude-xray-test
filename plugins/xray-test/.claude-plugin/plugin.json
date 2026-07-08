@@ -1,0 +1,11 @@
+{
+  "name": "xray-test",
+  "version": "0.1.0",
+  "description": "Test one Xray (XTLS/Xray-core) client config across many Xray-core versions: which versions open sites, exit-node IP + geo + tunnel latency on success, and a git-grounded reason + fix on failure. Cross-platform (pwsh 7+, Windows/Linux/macOS).",
+  "author": {
+    "name": "kewldan"
+  },
+  "homepage": "https://github.com/kewldan/claude-xray-test",
+  "license": "MIT",
+  "keywords": ["xray", "xray-core", "xtls", "reality", "vless", "vmess", "trojan", "proxy", "networking"]
+}

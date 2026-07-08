@@ -1,0 +1,20 @@
+{
+  "name": "kewldan-xray-tools",
+  "owner": {
+    "name": "kewldan"
+  },
+  "metadata": {
+    "description": "Tools for testing Xray (XTLS/Xray-core) configs across versions.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "xray-test",
+      "source": "./plugins/xray-test",
+      "description": "Test one Xray config across many Xray-core versions: which versions open sites, exit-node IP + geo + latency, and git-grounded diagnosis of failures.",
+      "version": "0.1.0",
+      "category": "networking",
+      "keywords": ["xray", "xray-core", "xtls", "reality", "vless", "vmess", "proxy"]
+    }
+  ]
+}
