@@ -1,0 +1,8 @@
+# Normalize text; keep shell/PowerShell scripts LF so they run on Linux/macOS.
+* text=auto eol=lf
+*.ps1 text eol=lf
+*.md  text eol=lf
+*.json text eol=lf
+*.png binary
+*.zip binary
+*.dat binary
